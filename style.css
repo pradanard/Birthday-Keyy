@@ -1,0 +1,787 @@
+@import url(
+'https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap'
+);
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #10090e;
+    color: white;
+    font-family: Poppins, sans-serif;
+    overflow-x: hidden;
+}
+
+/* ================= OPENING ================= */
+
+#opening {
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle,
+            rgba(236,137,174,.2),
+            transparent 40%
+        ),
+        #10090e;
+
+    transition: 1.5s;
+}
+
+.opening-content {
+    padding: 25px;
+}
+
+.tiny-title {
+    font-size: 10px;
+    letter-spacing: 6px;
+    color: #d99ab8;
+    margin-bottom: 30px;
+}
+
+.opening-content h1 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(80px, 15vw, 150px);
+    font-weight: 500;
+    line-height: .8;
+}
+
+.opening-content h1 span {
+    color: #ef93b7;
+}
+
+.opening-content p {
+    margin-top: 35px;
+    color: #a99da3;
+    line-height: 1.9;
+    font-size: 14px;
+}
+
+button {
+    font-family: inherit;
+}
+
+#startBtn,
+.game-button {
+    margin-top: 35px;
+    padding: 14px 30px;
+
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 50px;
+
+    background: rgba(255,255,255,.06);
+    color: white;
+
+    cursor: pointer;
+
+    transition: .3s;
+}
+
+#startBtn:hover,
+.game-button:hover {
+    background: #e88aad;
+    transform: scale(1.05);
+}
+
+/* ================= MAIN ================= */
+
+#main {
+    opacity: 0;
+    transition: 2s;
+}
+
+section {
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 100px 25px;
+}
+
+.section-inner {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: #e795b7;
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(65px, 10vw, 120px);
+    font-weight: 500;
+    line-height: .85;
+}
+
+h2 span {
+    color: #ed91b6;
+    font-style: italic;
+}
+
+.game-description {
+    max-width: 520px;
+    margin: 30px auto;
+    color: #91868d;
+    line-height: 1.9;
+    font-size: 13px;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(236,122,169,.15),
+            transparent 45%
+        );
+}
+
+.hero h2 {
+    font-size: clamp(75px, 13vw, 150px);
+}
+
+.hero p {
+    margin-top: 40px;
+    color: #aaa;
+    line-height: 2;
+}
+
+.scroll-text {
+    margin-top: 80px;
+    color: #666;
+    font-size: 9px;
+    letter-spacing: 4px;
+}
+
+/* ================= CAKE ================= */
+
+.game-section {
+    background: #0d080c;
+}
+
+.cake-area {
+    position: relative;
+
+    width: 300px;
+    height: 280px;
+
+    margin: 50px auto 20px;
+}
+
+.cake {
+    position: absolute;
+
+    bottom: 10px;
+    left: 50%;
+
+    transform: translateX(-50%);
+}
+
+.cake-top {
+    width: 230px;
+    height: 45px;
+
+    border-radius: 50%;
+
+    background: #f5b7c9;
+
+    margin: auto;
+}
+
+.cake-body {
+    width: 230px;
+    height: 120px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: #d9799d;
+
+    border-radius:
+        0 0 25px 25px;
+
+    font-size: 70px;
+}
+
+.candle {
+    position: absolute;
+
+    left: 50%;
+    top: 65px;
+
+    width: 18px;
+    height: 65px;
+
+    transform: translateX(-50%);
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            #fff,
+            #fff 5px,
+            #ef91b6 5px,
+            #ef91b6 10px
+        );
+
+    border-radius: 4px;
+}
+
+.flame {
+    position: absolute;
+
+    top: 20px;
+    left: 50%;
+
+    transform: translateX(-50%);
+
+    font-size: 45px;
+
+    cursor: pointer;
+
+    animation:
+        flame 0.7s infinite alternate;
+}
+
+@keyframes flame {
+    from {
+        transform:
+            translateX(-50%)
+            scale(.9);
+    }
+
+    to {
+        transform:
+            translateX(-50%)
+            scale(1.1);
+    }
+}
+
+.flame.off {
+    display: none;
+}
+
+.game-message {
+    min-height: 30px;
+
+    margin-top: 25px;
+
+    color: #eda0bd;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size: 25px;
+}
+
+/* ================= HEART GAME ================= */
+
+.hearts-section {
+    background:
+        radial-gradient(
+            circle,
+            rgba(230,117,164,.08),
+            transparent 50%
+        );
+}
+
+.score-board {
+    display: flex;
+    justify-content: center;
+    gap: 70px;
+
+    margin: 35px 0;
+
+    color: #777;
+    font-size: 9px;
+    letter-spacing: 3px;
+}
+
+.score-board strong {
+    display: block;
+
+    margin-top: 8px;
+
+    color: #ed91b6;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size: 30px;
+}
+
+.heart-game {
+    position: relative;
+
+    width: min(850px, 95vw);
+    height: 430px;
+
+    margin: auto;
+
+    overflow: hidden;
+
+    border:
+        1px solid
+        rgba(255,255,255,.08);
+
+    border-radius: 25px;
+
+    background:
+        radial-gradient(
+            circle at center,
+            rgba(239,145,182,.08),
+            transparent 60%
+        );
+}
+
+.game-overlay {
+    position: absolute;
+    inset: 0;
+
+    z-index: 20;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    background:
+        rgba(10,5,8,.75);
+
+    backdrop-filter: blur(5px);
+}
+
+.game-overlay h3 {
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size: 55px;
+}
+
+.falling-heart {
+    position: absolute;
+
+    top: -50px;
+
+    cursor: pointer;
+
+    font-size: 30px;
+
+    user-select: none;
+
+    animation:
+        fall linear forwards;
+}
+
+@keyframes fall {
+    to {
+        top: 480px;
+        opacity: 0;
+    }
+}
+
+/* ================= GIFTS ================= */
+
+.gifts {
+    display: flex;
+
+    justify-content: center;
+
+    gap: 40px;
+
+    margin-top: 60px;
+}
+
+.gift {
+    width: 130px;
+    height: 130px;
+
+    border: none;
+
+    border-radius: 25px;
+
+    background:
+        rgba(255,255,255,.05);
+
+    font-size: 65px;
+
+    cursor: pointer;
+
+    transition: .4s;
+}
+
+.gift:hover {
+    transform:
+        translateY(-15px)
+        rotate(4deg);
+
+    background:
+        rgba(236,140,176,.15);
+}
+
+/* ================= MEMORIES ================= */
+
+.memories {
+    background: #100a0e;
+}
+
+.gallery {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 40px;
+
+    max-width: 800px;
+
+    margin: 60px auto;
+}
+
+.polaroid {
+    padding: 12px 12px 35px;
+
+    background: #f7efeb;
+
+    box-shadow:
+        0 30px 50px
+        rgba(0,0,0,.5);
+
+    transition: .5s;
+}
+
+.polaroid:nth-child(1) {
+    transform: rotate(-3deg);
+}
+
+.polaroid:nth-child(2) {
+    transform: rotate(3deg);
+}
+
+.polaroid:nth-child(3) {
+    transform: rotate(2deg);
+}
+
+.polaroid:nth-child(4) {
+    transform: rotate(-2deg);
+}
+
+.polaroid:hover {
+    transform:
+        rotate(0)
+        scale(1.05);
+
+    z-index: 5;
+}
+
+.polaroid img {
+    width: 100%;
+    height: 300px;
+
+    object-fit: cover;
+}
+
+.polaroid p {
+    margin-top: 12px;
+
+    color: #3d3035;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size: 21px;
+}
+
+/* ================= LETTER ================= */
+
+.letter-section {
+    background:
+        radial-gradient(
+            circle,
+            rgba(237,135,176,.1),
+            transparent 50%
+        );
+}
+
+.envelope {
+    font-size: 75px;
+
+    animation:
+        float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.letter {
+    display: none;
+
+    max-width: 750px;
+
+    margin: 50px auto 0;
+
+    padding: 50px;
+
+    text-align: left;
+
+    color: #32282c;
+
+    background: #f7efeb;
+
+    border-radius: 8px;
+
+    box-shadow:
+        0 30px 80px
+        rgba(0,0,0,.5);
+}
+
+.letter.show {
+    display: block;
+
+    animation:
+        letterOpen 1s ease;
+}
+
+@keyframes letterOpen {
+    from {
+        opacity: 0;
+        transform:
+            translateY(30px)
+            scale(.95);
+    }
+
+    to {
+        opacity: 1;
+        transform:
+            translateY(0)
+            scale(1);
+    }
+}
+
+.letter h3 {
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size: 40px;
+
+    margin-bottom: 25px;
+}
+
+#letterText {
+    white-space: pre-line;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size: 21px;
+
+    line-height: 1.8;
+}
+
+.signature {
+    margin-top: 35px;
+
+    text-align: right;
+
+    color: #a34e76;
+
+    font-family:
+        "Cormorant Garamond",
+        serif;
+
+    font-size: 25px;
+}
+
+/* ================= FINAL ================= */
+
+.final {
+    background:
+        radial-gradient(
+            circle,
+            rgba(236,128,173,.15),
+            transparent 45%
+        );
+}
+
+.big-heart {
+    font-size: 75px;
+
+    animation:
+        heartbeat 1.2s infinite;
+}
+
+@keyframes heartbeat {
+    50% {
+        transform: scale(1.2);
+    }
+}
+
+.final p {
+    max-width: 520px;
+
+    margin: 40px auto;
+
+    color: #91868d;
+
+    line-height: 2;
+}
+
+.final-birthday {
+    margin-top: 50px;
+
+    color: #e995b8;
+
+    font-size: 11px;
+
+    letter-spacing: 4px;
+}
+
+/* ================= MUSIC ================= */
+
+.music-btn {
+    position: fixed;
+
+    right: 20px;
+    bottom: 20px;
+
+    z-index: 999;
+
+    width: 50px;
+    height: 50px;
+
+    border-radius: 50%;
+
+    border:
+        1px solid
+        rgba(255,255,255,.2);
+
+    background:
+        rgba(0,0,0,.5);
+
+    color: white;
+
+    cursor: pointer;
+}
+
+/* ================= FLOATING HEART ================= */
+
+.float-heart {
+    position: fixed;
+
+    bottom: -30px;
+
+    z-index: 500;
+
+    pointer-events: none;
+
+    animation:
+        floatHeart
+        linear forwards;
+}
+
+@keyframes floatHeart {
+
+    to {
+        transform:
+            translateY(-110vh)
+            translateX(var(--move))
+            scale(1.5);
+
+        opacity: 0;
+    }
+
+}
+
+/* ================= CONFETTI ================= */
+
+.confetti {
+    position: fixed;
+
+    top: -20px;
+
+    width: 7px;
+    height: 12px;
+
+    z-index: 9999;
+
+    pointer-events: none;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:700px) {
+
+    section {
+        padding:
+            80px 20px;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+
+        max-width: 350px;
+    }
+
+    .polaroid img {
+        height: 350px;
+    }
+
+    .gifts {
+        gap: 12px;
+    }
+
+    .gift {
+        width: 90px;
+        height: 90px;
+        font-size: 45px;
+    }
+
+    .heart-game {
+        height: 380px;
+    }
+
+    .letter {
+        padding: 30px 22px;
+    }
+
+    #letterText {
+        font-size: 18px;
+    }
+
+    .cake-area {
+        transform: scale(.85);
+    }
+}

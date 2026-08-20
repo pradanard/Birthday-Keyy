@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For Keyy ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= OPENING ================= -->
+
+<div id="opening">
+
+    <div class="opening-content">
+
+        <div class="tiny-title">
+            A LITTLE SURPRISE FOR
+        </div>
+
+        <h1>
+            Keyy<span>.</span>
+        </h1>
+
+        <p>
+            I made something special for you.
+            <br>
+            Take your time and enjoy every little surprise. ♡
+        </p>
+
+        <button id="startBtn">
+            Begin the Journey ✨
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= MUSIC ================= -->
+
+<audio id="music" loop>
+    <source src="music.mp3" type="audio/mpeg">
+</audio>
+
+<button id="musicBtn" class="music-btn">
+    🎵
+</button>
+
+
+<!-- ================= MAIN ================= -->
+
+<main id="main">
+
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="eyebrow">
+            AUGUST 21, 2008
+        </div>
+
+        <h2>
+            Happy
+            <br>
+            <span>Birthday, Keyy.</span>
+        </h2>
+
+        <p>
+            Today is not just another day.
+            <br><br>
+            It is the day the world became
+            a little more beautiful because
+            you were born.
+        </p>
+
+        <div class="scroll-text">
+            ↓ SCROLL TO BEGIN ↓
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CAKE GAME ================= -->
+
+<section class="game-section">
+
+    <div class="section-inner">
+
+        <div class="eyebrow">
+            LEVEL 01
+        </div>
+
+        <h2>
+            Make a <span>Wish.</span>
+        </h2>
+
+        <p class="game-description">
+            Your birthday cake is waiting.
+            <br>
+            Click the candle to blow it out.
+        </p>
+
+        <div class="cake-area">
+
+            <div class="flame" id="flame">
+                🔥
+            </div>
+
+            <div
+                class="candle"
+                id="candle"
+            ></div>
+
+            <div class="cake">
+
+                <div class="cake-top"></div>
+
+                <div class="cake-body">
+                    🎂
+                </div>
+
+            </div>
+
+        </div>
+
+        <button
+            id="candleBtn"
+            class="game-button"
+        >
+            Blow Out The Candle 🕯️
+        </button>
+
+        <div
+            id="cakeMessage"
+            class="game-message"
+        ></div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= HEART GAME ================= -->
+
+<section
+    class="game-section hearts-section"
+    id="heartGameSection"
+>
+
+    <div class="section-inner">
+
+        <div class="eyebrow">
+            LEVEL 02
+        </div>
+
+        <h2>
+            Catch the <span>Hearts.</span>
+        </h2>
+
+        <p class="game-description">
+            Catch as many hearts as you can
+            before the timer reaches zero.
+        </p>
+
+        <div class="score-board">
+
+            <div>
+                SCORE
+                <strong id="score">0</strong>
+            </div>
+
+            <div>
+                TIME
+                <strong id="timer">20</strong>
+            </div>
+
+        </div>
+
+        <div
+            id="heartGame"
+            class="heart-game"
+        >
+
+            <div
+                id="gameStartOverlay"
+                class="game-overlay"
+            >
+
+                <h3>
+                    Ready?
+                </h3>
+
+                <button
+                    id="startHeartGame"
+                    class="game-button"
+                >
+                    Start Game 💗
+                </button>
+
+            </div>
+
+        </div>
+
+        <div
+            id="heartResult"
+            class="game-message"
+        ></div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GIFT GAME ================= -->
+
+<section class="game-section">
+
+    <div class="section-inner">
+
+        <div class="eyebrow">
+            LEVEL 03
+        </div>
+
+        <h2>
+            Choose Your <span>Gift.</span>
+        </h2>
+
+        <p class="game-description">
+            Three gifts are waiting for you.
+            <br>
+            Only one knows your special surprise.
+        </p>
+
+        <div class="gifts">
+
+            <button class="gift" data-gift="1">
+                🎁
+            </button>
+
+            <button class="gift" data-gift="2">
+                🎁
+            </button>
+
+            <button class="gift" data-gift="3">
+                🎁
+            </button>
+
+        </div>
+
+        <div
+            id="giftMessage"
+            class="game-message"
+        ></div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MEMORIES ================= -->
+
+<section class="memories">
+
+    <div class="section-inner">
+
+        <div class="eyebrow">
+            LITTLE MEMORIES
+        </div>
+
+        <h2>
+            Our <span>Memories.</span>
+        </h2>
+
+        <p class="game-description">
+            Some moments are small,
+            but they become memories
+            worth keeping forever.
+        </p>
+
+        <div class="gallery">
+
+            <div class="polaroid">
+                <img src="foto1.jpg">
+                <p>A beautiful ♡</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="foto2.jpg">
+                <p>One of my favorites.</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="foto3.jpg">
+                <p>A moment worth remembering.</p>
+            </div>
+
+            <div class="polaroid">
+                <img src="foto4.jpg">
+                <p>Hopefully, many more to come ♡</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= LETTER ================= -->
+
+<section class="letter-section">
+
+    <div class="section-inner">
+
+        <div class="eyebrow">
+            THE LAST SURPRISE
+        </div>
+
+        <div class="envelope">
+            💌
+        </div>
+
+        <h2>
+            A Letter <span>For You.</span>
+        </h2>
+
+        <p class="game-description">
+            There is something I want you to know.
+        </p>
+
+        <button
+            id="letterBtn"
+            class="game-button"
+        >
+            Open My Letter 💌
+        </button>
+
+        <div
+            id="letter"
+            class="letter"
+        >
+
+            <h3>
+                Dear Keyy,
+            </h3>
+
+            <p id="letterText"></p>
+
+            <div
+                id="signature"
+                class="signature"
+            >
+                With Love,<br>
+                Someone Who Cares About You ♡
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FINAL ================= -->
+
+<section class="final">
+
+    <div class="section-inner">
+
+        <div class="big-heart">
+            ❤️
+        </div>
+
+        <div class="eyebrow">
+            ONE LAST THING
+        </div>
+
+        <h2>
+            Stay
+            <br>
+            <span>Beautiful.</span>
+        </h2>
+
+        <p>
+            I hope your smile will always
+            be bigger than your worries.
+            <br><br>
+            I hope every step you take
+            leads you to beautiful places.
+            <br><br>
+            And I hope you never forget
+            how special you are.
+        </p>
+
+        <div class="final-birthday">
+            Happy 18th Birthday, Keyy ♡
+        </div>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
